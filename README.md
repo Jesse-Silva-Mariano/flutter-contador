@@ -1,6 +1,6 @@
 # contador
 
-A new Flutter project.
+Meu primeiro projeto Flutter
 
 ## Getting Started
 
